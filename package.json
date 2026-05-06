@@ -1,0 +1,9 @@
+{
+  "name": "team-task-manager-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "./run-dev.sh",
+    "backend": "./run-backend.sh",
+    "frontend": "./run-frontend.sh"
+  }
+}
